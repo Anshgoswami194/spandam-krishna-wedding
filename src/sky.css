@@ -1,0 +1,67 @@
+.sky-opening{--px:0px;--py:0px;position:relative;isolation:isolate;display:grid;place-items:center;min-height:100svh;overflow:hidden;background:#eddfd1;text-align:center}
+.sky-world,.sky-dust,.sky-white,.sky-bubbles{position:absolute;inset:0}
+.sky-world{z-index:-2;perspective:760px;overflow:hidden}
+.sky-back{position:absolute;inset:-7%;width:114%;height:114%;max-width:none;object-fit:cover;transform:translate3d(var(--px),var(--py),0) scale(1.02);transition:transform 2.6s ease-out}
+.scene-1 .sky-back{transform:translate3d(var(--px),var(--py),90px) scale(1.12)}
+.scene-2 .sky-back{transform:translate3d(var(--px),var(--py),35px) scale(1.08)}
+.sky-light{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 49%,#fff6dfd9 0%,#fff1d6a6 31%,transparent 69%),linear-gradient(0deg,#7454433b,transparent 27%);opacity:.64;transition:opacity 1.6s}
+.scene-3 .sky-light,.scene-4 .sky-light{opacity:1}
+.sky-world::after{content:'';position:absolute;inset:49% -18% -16%;pointer-events:none;background:radial-gradient(ellipse at 40% 65%,#fff6e6b3,transparent 62%);animation:sky-mist 13s ease-in-out infinite alternate}
+.sky-world::before{content:'';position:absolute;z-index:1;inset:0 0 auto;height:clamp(140px,34vw,420px);pointer-events:none;background:url('/wedding/welcome-blossoms.webp') center top/cover;mask-image:linear-gradient(#000,transparent);transform-origin:top right;animation:branch-breeze 10s ease-in-out infinite alternate}
+.sky-light::after{content:'';position:absolute;inset:0;background:repeating-conic-gradient(from -22deg at 74% 68%,#fff7dc5c 0deg,transparent 7deg 24deg);mask-image:radial-gradient(ellipse at 74% 68%,#000,transparent 69%);animation:sky-rays 8s ease-in-out infinite alternate}
+.sky-cloud{position:absolute;bottom:-27%;width:78%;height:85%;background-size:200% 145%;mask-image:radial-gradient(ellipse,#000 19%,#0008 44%,transparent 69%);opacity:.82;transition:transform 2.5s ease,opacity 2s}
+.sky-cloud{animation:sky-bank 7s ease-in-out infinite alternate}
+.sky-cloud.right{animation-delay:-3s;animation-direction:alternate-reverse}
+.sky-cloud.left{left:-30%;background-position:left bottom;transform:translate3d(var(--px),var(--py),145px)}
+.sky-cloud.right{right:-30%;background-position:right bottom;transform:translate3d(var(--px),var(--py),175px)}
+.scene-1 .sky-cloud.left{transform:translate3d(calc(-9% + var(--px)),calc(1% + var(--py)),218px)}.scene-1 .sky-cloud.right{transform:translate3d(calc(9% + var(--px)),calc(1% + var(--py)),245px)}
+.scene-2 .sky-cloud.left,.scene-3 .sky-cloud.left,.scene-4 .sky-cloud.left{transform:translate3d(calc(-19% + var(--px)),calc(8% + var(--py)),165px)}
+.scene-2 .sky-cloud.right,.scene-3 .sky-cloud.right,.scene-4 .sky-cloud.right{transform:translate3d(calc(19% + var(--px)),calc(8% + var(--py)),185px)}
+.sky-rainbow{position:absolute;left:50%;top:15%;width:clamp(310px,73vw,1100px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,transparent 63%,#a7c6da73 65%,#c2d7a16b 66%,#f6da9780 67%,#edb3ae80 68%,transparent 70%);mask-image:linear-gradient(#000,transparent 52%);opacity:0;transition:opacity 2s}
+.scene-1 .sky-rainbow,.scene-2 .sky-rainbow{opacity:.92}.scene-3 .sky-rainbow,.scene-4 .sky-rainbow{opacity:.52}
+.sky-halo{position:absolute;left:50%;top:48%;width:min(62vw,61vh);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);border:1px solid #fff3c2;box-shadow:0 0 30px #fff3c5,inset 0 0 24px #fff5d2;opacity:0;transition:opacity 1.8s}
+.scene-2 .sky-halo,.scene-3 .sky-halo,.scene-4 .sky-halo{opacity:.7}
+.sky-dust{width:100%;height:100%;pointer-events:none;z-index:-1}
+.sky-bubbles{pointer-events:none}
+.sky-bubbles button{position:absolute;pointer-events:auto;aspect-ratio:1;border-radius:50%;border:1px solid #fff8edb8;background:radial-gradient(ellipse at 29% 20%,#fff9edc9,transparent 19%),radial-gradient(circle at 50% 48%,transparent 51%,#f0a6bd68 73%,#a4e7f3a0 91%);box-shadow:inset -4px -7px 20px #fff7d77d,0 3px 18px #795e5421;animation:sky-float 9s ease-in-out infinite;transition:opacity .26s,scale .7s;translate:-50% -50%}
+.sky-bubbles button:hover{scale:1.12}.sky-bubbles .popped{opacity:0;scale:1.6;pointer-events:none}
+.sky-title{z-index:1;pointer-events:none;padding:100px 12px 110px;width:100%}
+.sky-title .monogram{width:73px;height:73px;border-color:#a47753;background:#fff8e899;box-shadow:0 0 30px #fff0bd;margin-bottom:24px;outline:1px dashed #b58e68;outline-offset:5px}
+.sky-title h1{font-size:clamp(53px,9.5vw,145px);margin:13px auto 0;text-shadow:0 2px 24px #fff1d6}
+.sky-title h1 i{font-size:.53em;color:#8b5735}
+.sky-title .tagline{margin:17px 0 24px}
+.sky-title .eyebrow{color:#694933}
+.sky-date{letter-spacing:.17em}.sky-date span{margin:0 5px}
+.sky-enter,.sky-top button,.sky-bottom button{pointer-events:auto;min-height:44px;background:#fff8ebdc;color:#513827;border:1px solid #a88061;border-radius:999px}
+.sky-enter{padding:0 25px;min-height:55px;margin-top:27px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;box-shadow:0 0 30px #fff2c7;transition:background .25s,box-shadow .25s}
+.sky-enter span{margin-left:14px}.sky-enter:hover{background:#fffaf0;box-shadow:0 0 42px #fff5d9}
+.sky-top,.sky-bottom{position:absolute;z-index:2;left:clamp(14px,4vw,64px);right:clamp(14px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sky-top{top:clamp(14px,4vh,40px);justify-content:flex-end}.sky-bottom{bottom:clamp(14px,4vh,40px)}
+.sky-top button,.sky-bottom button{padding:0 14px;white-space:nowrap}
+.sky-kicker,.sky-progress{padding:6px 12px;background:#fff7ebed;border:1px solid #aa8368;border-radius:999px;color:#513827;font-size:14px;font-weight:700}
+.sky-kicker{letter-spacing:.12em}.sky-progress{display:flex;gap:10px}.sky-progress span:first-child{font-variant-numeric:tabular-nums}
+.sky-birds{position:absolute;top:20%;left:12%;font-size:24px;color:#725749;animation:sky-birds 18s linear infinite}
+.sky-butterfly{position:absolute;width:29px;animation:sky-flight 8s ease-in-out infinite;filter:drop-shadow(0 2px 3px #79452565)}
+.flight-0{top:29%;left:21%}.flight-1{top:64%;left:70%;animation-delay:-4s}.flight-2{top:40%;left:85%;animation-delay:-2s}
+.sky-heart{position:absolute;left:75%;top:46%;color:#fff7c7;text-shadow:0 0 12px #985327;font-size:42px;opacity:0}
+.scene-2 .sky-heart{animation:sky-heart 2.1s ease both}
+.sky-white{pointer-events:none;z-index:4;background:#fffdfa;animation:sky-white .95s ease-out both}
+.sky-prologue{max-width:calc(100% - 36px);padding:17px 26px;background:#fff6e3d9;border-radius:999px;animation:sky-reveal 1.1s ease-out both}
+.scene-4 .sky-title{animation:sky-bloom 1s cubic-bezier(.22,.7,.25,1) both}
+.scene-4 .sky-enter{animation:sky-reveal .65s .6s ease-out both}
+.sky-leaving .sky-world{transform:scale(1.32);transition:transform .8s ease-in}
+.sky-leaving .sky-bubbles button{scale:3;opacity:0}
+.sky-leaving .sky-white{animation:sky-out .78s ease-in both}
+@keyframes sky-white{from{opacity:1}to{opacity:0}}
+@keyframes sky-out{from{opacity:0}to{opacity:1}}
+@keyframes sky-rays{from{opacity:.3}to{opacity:.82}}
+@keyframes sky-mist{from{transform:translateX(-8%) scale(.96);opacity:.54}to{transform:translateX(12%) scale(1.13);opacity:.88}}
+@keyframes sky-bank{from{translate:-3% 2%}to{translate:5% -9%}}
+@keyframes sky-bloom{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes sky-float{0%,100%{transform:translate3d(0,0,0) scale(.88)}50%{transform:translate3d(18px,-29px,0) scale(1.14)}}
+@keyframes sky-flight{0%,100%{transform:translate(0,0) rotate(-18deg) scaleX(.8)}30%{transform:translate(40px,-24px) rotate(19deg) scaleX(.44)}57%{transform:translate(70px,8px) rotate(5deg) scaleX(1)}}
+@keyframes sky-birds{from{transform:translateX(-20vw)}to{transform:translateX(100vw)}}
+@keyframes sky-heart{0%,100%{opacity:0;transform:translateY(12px)}50%{opacity:.95;transform:translateY(-12px)}}
+@keyframes sky-reveal{from{opacity:.35;transform:translateY(10px);letter-spacing:0.02em}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.sky-title h1{max-width:100%;font-size:clamp(46px,10.7vw,68px)}.sky-title .monogram{margin-bottom:17px}.sky-date{letter-spacing:.04em}.sky-bubbles button{max-width:75px}.sky-kicker{letter-spacing:.035em}.sky-progress{gap:6px}.sky-back{object-position:60% center}}
+@media(prefers-reduced-motion:reduce){.sky-white{display:none}.sky-butterfly,.sky-birds{display:none}}

@@ -1,0 +1,15 @@
+.celebration-dial{max-width:590px;margin:24px auto 0}
+.wheel-hint,.wheel-zone{color:#6c5247}
+.wheel-zone{margin-top:12px}
+.wheel-dates{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px auto 25px}
+.wheel-dates button{min-height:44px;border:1px solid #ac8566;border-radius:999px;padding:0 14px;background:#fff8ef}
+.program-arch{width:min(100%,380px);margin:auto;padding:clamp(42px,9vw,68px) 18px 24px;border:1px solid #a97d56;border-radius:50% 50% 16px 16px / 43% 43% 16px 16px;background:linear-gradient(155deg,#faf0d9,#fffdf6 54%,#f8e9df);box-shadow:inset 0 0 0 6px #fffaf2,inset 0 0 0 7px #d9ba91,0 16px 34px #7b50351c}
+.program-detail{min-height:168px;display:grid;place-items:center}
+.wheel-schedule{width:100%;animation:program-in .48s ease-out both}
+.wheel-schedule .eyebrow{letter-spacing:.1em}
+.wheel-schedule h3{font-size:clamp(31px,7vw,47px);margin:5px 0 8px}
+.program-arrows{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:13px;color:#694932}
+.program-arrows button{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:50%;border:1px solid #b38d65;background:#fffaf0;font-size:20px}
+.program-arrows button:hover:not(:disabled){background:#f2d69b}
+.program-arrows button:disabled{border-color:#dac5a9;background:#f4eadb;cursor:default}
+@keyframes program-in{from{opacity:.5;transform:translateY(9px)}to{opacity:1;transform:none}}

@@ -1,0 +1,11 @@
+{
+  "title": "Wedding",
+  "description": "A cinematic wedding invitation for Spandan and Krishna, sharing their love story, live countdown, celebration schedule, venue details, and directions with guests.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

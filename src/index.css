@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@layer base {
+  html{scroll-behavior:smooth;scroll-padding-top:78px}
+  body{background:#fffcf7;color:#46352e;font:500 14px/1.65 Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,.brand,.tagline,blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1}
+  button{cursor:pointer}
+  a:focus-visible,button:focus-visible,iframe:focus-visible{outline:2px solid #75462f;outline-offset:4px}
+}
+.site-header{@apply flex items-center justify-between px-5 md:px-14;position:sticky;top:0;z-index:10;height:72px;background:#fffcf8;border-bottom:1px solid #eaded2}
+.brand{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:29px;white-space:nowrap}
+.brand i,h1 i,.finale i{color:#936444;font-weight:400}
+.site-header nav{@apply flex items-center gap-9;position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+.site-header nav a,.header-date,.back{display:inline-flex;align-items:center;min-height:44px}
+.site-header nav a:hover,.back:hover{text-decoration:underline;text-underline-offset:5px}
+.header-date,.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:14px;font-weight:700;color:#78563f}
+.header-date{letter-spacing:.13em}
+.menu{display:none;min-height:44px}
+.hero{min-height:clamp(560px,72vh,740px);position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;text-align:center;background:#f4e2d0}
+.hero-image,.finale-image{position:absolute;inset:0;z-index:-2}
+.hero-image img,.finale-image img,.venue img,.portrait img{width:100%;height:100%;object-fit:cover}
+.hero-image img{animation:camera 18s ease-out both}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,#fff7e7af 0%,#fff8ec42 51%,transparent 78%),linear-gradient(0deg,#fffcf7 0%,transparent 20%)}
+.hero-copy{padding:48px 18px 70px;animation:arrive 1.2s ease both}
+.monogram{font:500 26px/1 'Cormorant Garamond',serif;border:1px solid #9e7456;border-radius:50%;width:58px;height:58px;margin:0 auto 23px;display:flex;gap:2px;align-items:center;justify-content:center;color:#78563f}
+.monogram span{font-size:14px}
+h1{font-size:clamp(57px,8.8vw,134px);letter-spacing:-.055em;margin:12px 0 15px}
+h1 i{font-size:.76em;padding-right:.09em}
+.flourish{display:flex;gap:11px;align-items:center;justify-content:center;color:#916749;font-size:22px;line-height:1;margin:0 auto 15px}
+.flourish span{width:41px;height:1px;background:#b58d6c}
+.tagline{font-style:italic;font-size:clamp(25px,3vw,37px);margin:11px 0 20px}
+.hero-date{letter-spacing:.14em}
+.hero-date b{padding:0 6px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-height:49px;padding:0 25px;background:#785439;color:#fffaf4;border:1px solid #785439;border-radius:999px;margin-top:26px;transition:background .2s}
+.button:hover{background:#533824}
+.scroll-cue{position:absolute;bottom:11px;display:grid;place-items:center;width:44px;height:44px;font-size:25px;color:#78563f}
+.petals{position:absolute;inset:0;pointer-events:none}
+.petals span{position:absolute;top:-24px;width:13px;height:8px;border-radius:90% 20% 80% 30%;background:#d88f91;opacity:.48;animation:petal linear infinite}
+.panel{text-align:center;padding:72px 20px}
+.countdown{padding-top:30px;background:linear-gradient(#fffcf7,#fff8f0)}
+h2{font-size:clamp(45px,6vw,76px);letter-spacing:-.035em;margin:10px 0}
+.rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(7px,3vw,34px);max-width:620px;margin:32px auto 24px}
+.ring{position:relative;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:50%;border:1px solid #bf9b79;background:#fffaf3;box-shadow:0 0 23px #e7c9ac80}
+.ring::after{content:'';position:absolute;inset:5px;border-radius:50%;border:1px solid #e2c3a5;border-top-color:#946a49;animation:orbit 14s linear infinite;pointer-events:none}
+.ring strong{font:500 clamp(27px,5vw,55px)/.95 'Cormorant Garamond',serif;animation:tick .28s ease}
+.ring span{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#78563f;margin-top:5px}
+.date{letter-spacing:.13em}
+.lead{margin:14px auto 0;max-width:530px;color:#6c5247}
+.story{background:linear-gradient(130deg,#f9eeee,#fffaf3 53%,#eef4f7)}
+.gallery{display:grid;grid-template-columns:1fr 1.32fr 1fr;align-items:center;gap:clamp(7px,3vw,30px);max-width:820px;margin:35px auto 18px}
+.portrait{display:block;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid #af8669;padding:5px;background:#fff8ee;transition:transform .4s;animation:bob 6s ease-in-out infinite}
+.portrait:last-child{animation-delay:-3s}
+.portrait.featured{box-shadow:0 12px 35px #6e47322e;animation:none}
+.portrait img{border-radius:50%;animation:arrive .55s ease both;object-position:50% 42%}
+.gallery-controls{display:flex;justify-content:center;align-items:center;gap:12px}
+.gallery-controls p{min-width:min(210px,50vw);font:italic 500 clamp(21px,4vw,29px)/1.1 'Cormorant Garamond',serif}
+.gallery-controls button{width:44px;height:44px;border:1px solid #b48b70;border-radius:50%;font-size:20px}
+.gallery-controls button:hover,.day-switch button:hover{background:#f4e4d7}
+.gallery-note{color:#78563f;margin-top:7px}
+.celebrations{background:#fffcf7}
+.day-switch{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px 0}
+.day-switch button{min-height:44px;padding:0 16px;border:1px solid #b48b70;border-radius:999px}
+.day-switch button[aria-pressed=true]{background:#785439;color:#fffaf4}
+h3{font-size:35px;margin-bottom:20px}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px;max-width:900px;margin:auto}
+.event-card{border:1px solid #e2ccba;border-radius:70px 70px 12px 12px;padding:24px 15px;background:#f9eee6;animation:arrive .55s ease both}
+.event-card:nth-child(3n+2){background:#f8edef}.event-card:nth-child(3n){background:#ecf2f5}
+.event-icon{display:block;font-size:30px;color:#8c6248;margin-bottom:5px}
+h4{font-size:33px;margin:7px 0 9px}
+.venue{background:#edf2f4}
+.venue-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:1000px;margin:30px auto 0}
+.venue-grid figure,.venue-grid iframe{position:relative;width:100%;height:320px;border:1px solid #bca38d;border-radius:12px;overflow:hidden;background:#f4e9dc}
+.venue-grid figcaption{position:absolute;bottom:12px;left:12px;background:#fffaf1;padding:4px 10px;border-radius:20px}
+.finale{position:relative;isolation:isolate;min-height:570px;display:grid;align-items:end;justify-items:center;text-align:center;background:#f2e0d1}
+.finale-copy{width:100%;padding:85px 20px 40px;background:linear-gradient(transparent,#fff5e9 39%)}
+.finale-copy blockquote{font-style:italic;font-size:clamp(24px,3vw,33px);line-height:1.15;max-width:650px;margin:20px auto 0}
+.photo-fallback{display:grid;place-items:center;width:100%;height:100%;background:#f1e2d6;color:#5b4135;padding:10px}
+footer{@apply flex flex-wrap items-center justify-between gap-4 px-5 md:px-14;min-height:78px;background:#fffcf7}
+@keyframes camera{from{transform:scale(1.12) translateY(-1%)}to{transform:scale(1)}}
+@keyframes arrive{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@keyframes petal{to{transform:translate(90px,800px) rotate(330deg)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes tick{from{transform:translateY(4px);opacity:.65}to{transform:translateY(0);opacity:1}}
+@keyframes bob{50%{transform:translateY(-7px) rotate(2deg)}}
+@media(max-width:640px){
+  .site-header{height:64px}.header-date{display:none}.menu{display:block}
+  .site-header nav{display:none;position:absolute;inset:64px 0 auto;transform:none;background:#fffcf8;padding:8px 20px;border-bottom:1px solid #e2ccba;gap:16px;justify-content:center;flex-wrap:wrap}
+  .site-header nav.open{display:flex}.hero{min-height:580px}.hero-image img{object-position:61% center}
+  h1{max-width:440px}.hero-date{font-size:14px;letter-spacing:.06em}.panel{padding:56px 15px}.countdown{padding-top:26px}
+  .ring::after{inset:3px}.ring span{letter-spacing:0}.venue-grid{grid-template-columns:1fr}.venue-grid figure,.venue-grid iframe{height:255px}.finale{min-height:520px}
+}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
